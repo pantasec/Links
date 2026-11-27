@@ -1,418 +1,62 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
-  <title>Fórmate con profesionales · Consigue tu empleo en Ciberseguridad | LionxSecurity</title>
-  <meta name="description" content="Fórmate con profesionales en activo y consigue tu primer empleo en ciberseguridad. Sin experiencia previa. Metodología práctica. Agenda tu llamada ahora.">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    body {
-      background: #0a0a0a; color: #ffffff; line-height: 1.5; min-height: 100vh;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: linear-gradient(145deg, #0a0a0a 0%, #1a1a1a 50%, #0d0d0d 100%);
-    }
-
-    .container { max-width: 1300px; margin: 0 auto; padding: 35px 30px 70px; position: relative; z-index: 2; }
-
-    /* HEADER */
-    .logo-area { display: flex; align-items: center; gap: 16px; margin-bottom: 45px; border-bottom: 2px solid #FF6600; padding-bottom: 22px; }
-    .logo-img { width: 58px; height: 58px; display: flex; align-items: center; justify-content: center; }
-    .logo-img img { width: 100%; height: auto; filter: drop-shadow(0 0 15px rgba(255,102,0,0.4)); transition: transform 0.3s ease; }
-    .logo-img img:hover { transform: scale(1.05); }
-    .logo-text { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.8px; color: #ffffff; }
-    .logo-text span { font-weight: 800; color: #FF6600; }
-
-    /* HERO */
-    .hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 55px; align-items: center; margin: 30px 0 50px; }
-    .hero h1 { font-size: 3.2rem; font-weight: 800; line-height: 1.2; margin-bottom: 20px; font-family: 'Plus Jakarta Sans', sans-serif; color: #ffffff; }
-    .hero h1 span { color: #FF6600; border-bottom: 4px solid #FF6600; display: inline-block; padding-bottom: 8px; }
-    .hero p { color: #c0c0c0; font-size: 1.2rem; margin-bottom: 30px; max-width: 520px; }
-    .hero-image-wrapper { position: relative; display: block; text-decoration: none; cursor: default; }
-    .hero-image { background: #1a1a1a; border-radius: 30px; overflow: hidden; border: 2px solid #FF6600; box-shadow: 0 35px 70px -10px rgba(255,102,0,0.3); transition: transform 0.4s ease, box-shadow 0.4s ease; }
-    .hero-image:hover { transform: scale(1.02) translateY(-5px); box-shadow: 0 40px 80px -5px rgba(255,102,0,0.4); border-color: #e65c00; }
-    .hero-image img { width: 100%; height: auto; display: block; }
-
-    /* BOTONES */
-    .btn-primary { background: #FF6600; color: #fff; border: none; padding: 18px 40px; font-size: 1.2rem; font-weight: 700; border-radius: 60px; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; transition: all 0.25s ease; box-shadow: 0 15px 35px rgba(255,102,0,0.3); margin-right: 18px; margin-bottom: 12px; }
-    .btn-primary:hover { background: #e65c00; transform: translateY(-4px) scale(1.02); box-shadow: 0 20px 45px rgba(255,102,0,0.5); }
-    .btn-outline { background: transparent; border: 2px solid #FF6600; color: #ffffff; padding: 16px 32px; font-size: 1.1rem; font-weight: 600; border-radius: 60px; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; transition: 0.25s; margin-bottom: 12px; }
-    .btn-outline:hover { background: rgba(255,102,0,0.15); border-color: #e65c00; box-shadow: 0 0 30px rgba(255,102,0,0.2); transform: translateY(-3px); }
-    
-    .btn-whatsapp { background: #25D366; color: #000; border: none; padding: 16px 32px; font-size: 1.1rem; font-weight: 700; border-radius: 60px; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; transition: all 0.25s; box-shadow: 0 15px 35px rgba(37,211,102,0.3); margin-bottom: 12px; cursor: pointer; border: none; font-family: inherit; }
-    .btn-whatsapp:hover { background: #1ebe5b; transform: translateY(-4px) scale(1.02); box-shadow: 0 20px 45px rgba(37,211,102,0.5); }
-
-    .highlight-box { background: rgba(20, 20, 20, 0.8); border-left: 6px solid #FF6600; padding: 24px 30px; border-radius: 0 28px 28px 0; margin: 40px 0 20px; backdrop-filter: blur(8px); }
-    .highlight-box p { font-size: 1.2rem; color: #ddd; }
-    .highlight-box strong { color: #FF6600; }
-
-    /* VIDEO SECTION */
-    .video-section { background: linear-gradient(145deg, #111111, #0a0a0a); border-radius: 60px; padding: 60px 50px; margin: 60px 0 70px; border: 1px solid #2a2a2a; position: relative; overflow: hidden; box-shadow: 0 25px 50px rgba(0,0,0,0.6); }
-    .video-section::after { content: ''; position: absolute; top: -100px; right: -100px; width: 350px; height: 350px; background: #FF6600; filter: blur(140px); opacity: 0.08; border-radius: 50%; }
-    .video-tag { display: inline-block; background: #FF6600; color: #fff; font-weight: 800; padding: 8px 26px; border-radius: 60px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2.5px; margin-bottom: 22px; }
-    .video-title { font-size: 2.7rem; font-weight: 700; margin-bottom: 25px; line-height: 1.2; font-family: 'Plus Jakarta Sans', sans-serif; color: #ffffff; }
-    .video-title span { color: #FF6600; }
-    .video-wrapper { max-width: 800px; margin: 35px auto; border-radius: 32px; overflow: hidden; box-shadow: 0 30px 60px rgba(255,102,0,0.2); border: 2px solid #FF6600; }
-    .video-wrapper iframe { width: 100%; aspect-ratio: 16 / 9; display: block; }
-    .cta-under-video { text-align: center; margin: 40px 0 10px; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
-    .video-section p { color: #bbb; }
-
-    /* CASOS DE ÉXITO */
-    .success-section { margin: 50px 0 60px; }
-    .success-section h2 { font-size: 2.8rem; font-weight: 800; text-align: center; margin-bottom: 20px; font-family: 'Plus Jakarta Sans', sans-serif; color: #ffffff; }
-    .success-section h2 span { color: #FF6600; border-bottom: 4px solid #FF6600; padding-bottom: 6px; }
-    .success-subtitle { text-align: center; color: #c0c0c0; font-size: 1.2rem; max-width: 700px; margin: 0 auto 45px auto; }
-    .success-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
-    .success-card { background: #151515; border-radius: 32px; padding: 30px 25px; text-align: center; border: 1px solid #2a2a2a; transition: all 0.3s ease; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
-    .success-card:hover { border-color: #FF6600; transform: translateY(-8px); box-shadow: 0 20px 40px rgba(255,102,0,0.1); }
-    
-    /* FIX IMÁGENES: Formato 4:3 para que se vean los certificados completos */
-    .success-card img { 
-      width: 100%; 
-      aspect-ratio: 4 / 3; 
-      object-fit: cover; 
-      border-radius: 20px; 
-      margin-bottom: 20px; 
-      border: 2px solid #2a2a2a; 
-      transition: transform 0.3s ease; 
-    }
-    
-    .success-card:hover img { transform: scale(1.02); }
-    .success-card h3 { font-size: 1.3rem; font-weight: 700; margin-bottom: 8px; color: #ffffff; }
-    .success-card .badge { display: inline-block; background: rgba(255, 102, 0, 0.15); color: #FF6600; padding: 4px 16px; border-radius: 60px; font-size: 0.75rem; font-weight: 600; margin-bottom: 12px; border: 1px solid rgba(255,102,0,0.2); }
-    .success-card p { color: #bbb; font-size: 0.95rem; line-height: 1.5; }
-
-    /* CTA FINAL */
-    .final-cta { background: linear-gradient(145deg, #111111, #0a0a0a); border-radius: 50px; padding: 60px 50px; text-align: center; border: 1px solid #2a2a2a; margin: 50px 0 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
-    .final-cta h2 { font-size: 2.5rem; font-weight: 800; margin-bottom: 15px; font-family: 'Plus Jakarta Sans', sans-serif; color: #ffffff; }
-    .final-cta h2 span { color: #FF6600; }
-    .final-cta p { color: #bbb; font-size: 1.1rem; max-width: 600px; margin: 0 auto 30px auto; }
-    .final-cta .btn-row { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
-
-    /* SECCIÓN FINAL: BOTONES WHATSAPP Y HERRAMIENTAS */
-    .final-actions-section { text-align: center; margin: 40px 0 10px; padding: 40px 20px; background: #111; border-radius: 40px; border: 1px solid #222; }
-    .final-actions-section p { color: #aaa; font-size: 1.05rem; margin-bottom: 20px; }
-    .final-actions-row { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
-    
-    .btn-wa-final { background: #25D366; color: #000; border: none; padding: 18px 40px; font-size: 1.15rem; font-weight: 700; border-radius: 60px; display: inline-flex; align-items: center; gap: 12px; cursor: pointer; transition: all 0.25s; box-shadow: 0 15px 35px rgba(37,211,102,0.35); font-family: inherit; text-decoration: none; }
-    .btn-wa-final:hover { background: #1ebe5b; transform: translateY(-4px) scale(1.02); box-shadow: 0 20px 45px rgba(37,211,102,0.55); }
-
-    .btn-tools-final { background: #FF6600; color: #fff; border: none; padding: 18px 40px; font-size: 1.15rem; font-weight: 700; border-radius: 60px; display: inline-flex; align-items: center; gap: 12px; cursor: pointer; transition: all 0.25s; box-shadow: 0 15px 35px rgba(255,102,0,0.35); font-family: inherit; text-decoration: none; }
-    .btn-tools-final:hover { background: #e65c00; transform: translateY(-4px) scale(1.02); box-shadow: 0 20px 45px rgba(255,102,0,0.55); }
-
-    .legal-footer { border-top: 1px solid #2a2a2a; padding-top: 40px; margin-top: 60px; display: flex; justify-content: center; gap: 60px; font-size: 0.85rem; color: #666; flex-wrap: wrap; }
-    .legal-footer a { color: #888; text-decoration: none; }
-    .legal-footer a:hover { color: #FF6600; }
-
-    /* ===== ESTILOS POPUPS COMUNES ===== */
-    .popup-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.85); backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; z-index: 9999; padding: 20px; animation: fadeIn .3s ease; }
-    .popup-overlay.show { display: flex; }
-    @keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
-    .popup-box { background: linear-gradient(145deg, #141414, #0a0a0a); border: 2px solid #25D366; border-radius: 32px; max-width: 480px; width: 100%; padding: 40px 32px 32px; position: relative; text-align: center; box-shadow: 0 30px 80px rgba(37,211,102,0.35); animation: popIn .4s cubic-bezier(0.16,1,0.3,1); max-height: 92vh; overflow-y: auto; }
-    @keyframes popIn { from{opacity:0; transform: scale(0.9) translateY(20px);} to{opacity:1; transform: scale(1) translateY(0);} }
-    .popup-close { position: absolute; top: 14px; right: 18px; background: none; border: none; color: #888; font-size: 1.6rem; cursor: pointer; line-height: 1; transition: color .2s; user-select: none; }
-    .popup-close:hover { color: #FF6600; }
-    .popup-badge { display: inline-block; background: rgba(37,211,102,0.15); color: #25D366; font-size: .75rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 6px 16px; border-radius: 60px; margin-bottom: 18px; border: 1px solid rgba(37,211,102,0.35); user-select: none; }
-    .popup-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.7rem; font-weight: 800; line-height: 1.2; margin-bottom: 12px; color: #fff; user-select: none; }
-    .popup-title span { color: #25D366; }
-    .popup-sub { color: #bbb; font-size: .95rem; margin-bottom: 22px; line-height: 1.45; user-select: none; }
-    .popup-privacy { font-size: .72rem; color: #666; margin-top: 14px; line-height: 1.4; text-align: center; user-select: none; }
-    .popup-privacy a { color: #888; }
-
-    .popup-phone-btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; background: #25D366; color: #000; border: none; padding: 16px 32px; font-size: 1.1rem; font-weight: 800; border-radius: 60px; text-decoration: none; transition: all 0.25s; box-shadow: 0 15px 35px rgba(37,211,102,0.4); width: 100%; margin-top: 10px; user-select: none; }
-    .popup-phone-btn:hover { background: #1ebe5b; transform: translateY(-3px) scale(1.02); box-shadow: 0 20px 45px rgba(37,211,102,0.6); }
-
-    /* ESTILOS ESPECÍFICOS POPUP EMAILOCTOPUS */
-    .popup-box.tools-popup { border-color: #FF6600; box-shadow: 0 30px 80px rgba(255,102,0,0.35); }
-    .popup-box.tools-popup .popup-badge { background: rgba(255,102,0,0.15); color: #FF6600; border-color: rgba(255,102,0,0.35); }
-    .popup-box.tools-popup .popup-title span { color: #FF6600; }
-    .popup-form-wrapper { text-align: center; display: flex; flex-direction: column; align-items: center; width: 100%; margin: 0 auto; }
-    .popup-form-wrapper iframe { margin: 0 auto !important; display: block !important; max-width: 100% !important; }
-
-    /* ===== STICKY BAR (BARRA INFERIOR) ===== */
-    .sticky-bar { position: fixed; left: 0; right: 0; bottom: -100px; z-index: 9000; background: rgba(10,10,10,0.95); backdrop-filter: blur(12px); border-top: 1px solid rgba(255,102,0,0.4); padding: 12px 20px; display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; transition: bottom 0.35s cubic-bezier(0.16,1,0.3,1); box-shadow: 0 -10px 30px rgba(0,0,0,0.6); }
-    .sticky-bar.show { bottom: 0; }
-    .sticky-bar .btn-primary, .sticky-bar .btn-outline { margin: 0; padding: 14px 28px; font-size: 1rem; }
-
-    /* RESPONSIVE */
-    @media (max-width: 1100px) {
-      .hero { grid-template-columns: 1fr; }
-      .success-grid { grid-template-columns: repeat(2, 1fr); }
-      .video-section { padding: 40px 25px; }
-      .video-title { font-size: 2.2rem; }
-    }
-    
-    @media (max-width: 768px) {
-      .container { padding: 20px 16px 90px; }
-      .logo-img { width: 48px; height: 48px; }
-      .logo-text { font-size: 24px; }
-      .hero h1 { font-size: 2rem; }
-      .hero p { font-size: 1rem; }
-      .btn-primary, .btn-outline, .btn-whatsapp, .btn-wa-final, .btn-tools-final { padding: 14px 24px; font-size: 1rem; width: 100%; justify-content: center; margin-right: 0; margin-bottom: 12px; }
-      .hero div > div { display: flex; flex-direction: column; }
-      .video-section { padding: 30px 20px; margin: 40px 0 50px; }
-      .video-title { font-size: 1.6rem; }
-      .success-grid { grid-template-columns: 1fr; }
-      .final-cta { padding: 40px 25px; }
-      .final-cta h2 { font-size: 1.8rem; }
-      .final-cta .btn-row, .cta-under-video, .final-actions-row { flex-direction: column; }
-      .popup-box { padding: 32px 22px 24px; }
-      .popup-title { font-size: 1.45rem; }
-      
-      /* Sticky Bar en Móvil */
-      .sticky-bar { 
-        padding: 10px 12px; 
-        gap: 8px; 
-        flex-wrap: nowrap; 
-        bottom: -100px;
-      }
-      .sticky-bar.show {
-        bottom: 0;
-      }
-      .sticky-bar .btn-primary, 
-      .sticky-bar .btn-outline { 
-        padding: 12px 10px; 
-        font-size: 0.85rem; 
-        flex: 1; 
-        justify-content: center;
-        white-space: nowrap;
-        margin: 0;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>Tu primer empleo en Ciberseguridad | LionxSecurity</title>
+<meta name="description" content="Aprende ciberseguridad desde cero con profesionales en activo. Cursos prácticos, preparación eJPT, mentoría y orientación laboral. Descubre LionxSecurity.">
+<meta property="og:title" content="De cero a tu primer empleo en ciberseguridad | LionxSecurity">
+<meta property="og:description" content="Una ruta práctica, profesionales en activo y acompañamiento para construir tu futuro en ciberseguridad.">
+<meta property="og:image" content="https://raw.githubusercontent.com/pantasec/Links/main/main.png">
+<link rel="icon" href="https://raw.githubusercontent.com/pantasec/Links/main/logo__lion.png">
+<style>
+:root{color-scheme:dark;--bg:#101010;--panel:#181818;--line:#333;--muted:#c4c4c4;--accent:#ff6600;--bright:#ff923d;--white:#fff;--radius:20px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ffb37a;outline-offset:5px}img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.13;letter-spacing:-.035em}h1{font-size:clamp(2.5rem,5vw,4.25rem);font-weight:850}h2{font-size:clamp(1.8rem,3.5vw,2.85rem);font-weight:800}h3{font-size:1.2rem}p{color:var(--muted)}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.accent{color:var(--bright)}.eyebrow{font-size:.76rem;text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:var(--bright);margin-bottom:13px}.header{border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:800;text-decoration:none;letter-spacing:-.04em}.brand img{width:44px;height:44px;object-fit:contain}.nav-link{font-size:.9rem;text-decoration:none;color:var(--muted);font-weight:700}.nav-link:hover{color:white}.hero{padding:64px 0 48px;background:radial-gradient(ellipse at 85% 20%,#382012 0%,transparent 55%)}.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:42px}.lead{font-size:clamp(1.02rem,1.5vw,1.2rem);margin:20px 0 24px;max-width:630px}.checks{display:grid;gap:9px;list-style:none;padding:0;margin:0 0 26px}.checks li{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:.95rem}.checks li:before{content:'✓';color:var(--bright);font-weight:900}.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;cursor:pointer;min-height:54px;padding:14px 20px;font-weight:800;border-radius:11px;line-height:1.25;text-align:center;border:1px solid transparent;transition:background .18s,transform .18s; font-size:.98rem}.btn:hover{transform:translateY(-2px)}.primary{background:var(--accent);color:#13100e;box-shadow:0 8px 24px #ff660025}.primary:hover{background:#ff8533}.secondary{background:#191919;color:white;border-color:#6c5648}.secondary:hover{background:#2c211a;border-color:var(--accent)}.micro{font-size:.83rem;margin-top:11px;color:#b9b9b9}.video-card{border:1px solid #49382d;background:#181818;border-radius:var(--radius);padding:13px;box-shadow:0 22px 70px #0006;min-width:0}.video-stage{position:relative;aspect-ratio:16/9;background:#0a0a0a;border-radius:12px;overflow:hidden}.video-launch{display:block;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#111;color:white;position:relative}.video-launch img{width:100%;height:100%;object-fit:cover;opacity:.75}.video-launch:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 45%,#000b);pointer-events:none}.play{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 0 0 8px #ff660034;color:#111;font-size:27px;padding-left:4px}.video-launch:hover .play{background:#ff943d}.video-stage iframe{width:100%;height:100%;border:0;display:block}.video-caption{padding:13px 5px 3px;display:flex;justify-content:space-between;align-items:center;gap:12px}.video-caption strong{font-size:.95rem}.video-caption a{color:var(--muted);font-size:.8rem;white-space:nowrap}.video-note{font-size:.78rem;padding:4px 5px 2px}.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}.trust-grid div{font-size:.9rem;font-weight:750}.trust-grid span{color:var(--bright);margin-right:6px}.section{padding:64px 0}.section+.section{border-top:1px solid var(--line)}.intro{max-width:740px;margin-bottom:28px}.intro p{margin-top:13px;font-size:1.02rem}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{padding:23px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}.card p{margin-top:9px;font-size:.93rem}.step{font-size:.83rem;font-weight:850;color:var(--bright);display:block;margin-bottom:12px;letter-spacing:.05em}.program-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.program-photo{width:100%;border-radius:var(--radius);border:1px solid var(--line);height:auto}.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.feature{padding:15px;border:1px solid var(--line);background:var(--panel);border-radius:12px}.feature strong{display:block;font-size:.95rem}.feature p{font-size:.84rem;margin-top:4px}.center{text-align:center}.center .actions{justify-content:center}.section-cta{margin-top:28px}.success-card{padding:15px}.success-card img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#101010;border-radius:12px;margin-bottom:17px}.success-card h3{font-size:1.05rem}.success-card blockquote{margin:12px 0 0;color:var(--muted);font-size:.93rem}.disclaimer{font-size:.78rem;margin-top:14px}.paths{display:grid;grid-template-columns:1fr 1fr;gap:16px}.path{display:flex;flex-direction:column;align-items:flex-start;gap:15px;padding:26px}.path.featured{border:1px solid #a74c17;background:linear-gradient(145deg,#2b1b11,#181818 70%)}.path .btn{margin-top:auto;width:100%}.path ul{padding-left:20px;margin:0;color:var(--muted);font-size:.93rem}.faq{max-width:850px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:17px 0}.faq summary{cursor:pointer;font-weight:750;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:'+';font-size:1.3rem;color:var(--bright)}.faq details[open] summary:after{content:'−'}.faq details p{margin-top:12px;font-size:.95rem}.final{background:radial-gradient(ellipse at 50% 0,#3b2112,transparent 75%),var(--panel);border:1px solid #59402e;border-radius:24px;padding:40px 24px;text-align:center}.final p{max-width:650px;margin:14px auto 24px}.resources{padding:28px 0 40px}.resources .actions{justify-content:center;margin-top:15px}.resources p{text-align:center;font-size:.94rem}.text-link{background:none;border:0;color:var(--muted);text-decoration:underline;text-underline-offset:4px;cursor:pointer;font-size:.9rem;padding:8px}.text-link:hover{color:white}.footer{border-top:1px solid var(--line);padding:25px 0 105px;font-size:.83rem;color:var(--muted)}.footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}.sticky{position:fixed;bottom:0;left:0;right:0;background:#111f;backdrop-filter:blur(10px);border-top:1px solid #5a3b27;padding:11px 0 max(11px,env(safe-area-inset-bottom));z-index:10;display:none}.sticky.visible{display:block}.sticky .wrap{display:flex;align-items:center;justify-content:center;gap:10px}.sticky .btn{min-height:44px;padding:10px 18px;font-size:.9rem}.sticky-label{font-weight:700;margin-right:12px;font-size:.9rem}.dialog{width:min(480px,calc(100% - 28px));max-height:90dvh;overflow:auto;background:#181818;border:1px solid #86522e;border-radius:20px;padding:28px;color:white;box-shadow:0 25px 80px #000a}.dialog::backdrop{background:#000b}.dialog .close{display:block;margin-left:auto;border:0;background:none;color:white;font-size:1.6rem;cursor:pointer;padding:0 5px}.dialog h2{font-size:1.65rem;margin:5px 0 12px}.dialog p{margin:8px 0 15px}.dialog .btn{width:100%;margin-top:8px}.dialog .privacy{font-size:.78rem}.form-wrap{width:100%;min-height:40px}.form-wrap iframe{max-width:100%!important}.skip{position:absolute;left:10px;top:-100px;background:white;color:black;padding:10px;z-index:100}.skip:focus{top:10px}
+@media(max-width:900px){.hero{padding:42px 0 34px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero h1{max-width:730px}.video-card{max-width:720px;width:100%;margin:auto}.trust-grid{grid-template-columns:repeat(2,1fr)}.program-grid{grid-template-columns:1fr}.program-photo{max-width:680px;margin:auto}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.section{padding:45px 0}}
+@media(max-width:560px){.wrap{width:calc(100% - 30px)}.nav{min-height:62px}.brand{font-size:1.13rem}.brand img{width:38px;height:38px}.nav-link{font-size:.8rem}.hero{padding:30px 0}.hero h1{font-size:clamp(2.15rem,9vw,3.1rem)}.lead{margin:14px 0 17px}.checks{margin-bottom:20px;gap:7px}.hero .actions,.final .actions{display:grid;grid-template-columns:1fr}.hero .btn,.final .btn{width:100%}.micro{font-size:.78rem}.grid3,.paths{grid-template-columns:1fr}.features{gap:8px}.feature{padding:12px}.trust-grid{gap:10px;text-align:left}.trust-grid div{font-size:.79rem}.video-card{padding:8px}.video-caption{flex-wrap:wrap;gap:3px}.section{padding:39px 0}.intro{margin-bottom:20px}.card{padding:18px}.success-card img{max-height:280px}.sticky-label{display:none}.sticky .wrap{width:calc(100% - 20px);gap:8px}.sticky .btn{flex:1;padding:10px 7px;font-size:.82rem}.footer{padding-bottom:100px}.play{width:58px;height:58px}.final{padding:30px 17px}.dialog{padding:22px}.section-cta .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
 </head>
 <body>
-  <div class="container">
-    <!-- HEADER -->
-    <div class="logo-area">
-      <div class="logo-img"><img src="https://raw.githubusercontent.com/pantasec/Links/main/logo__lion.png" alt="LionxSecurity"></div>
-      <div class="logo-text">Lionx<span>Security</span></div>
-    </div>
-
-    <!-- HERO -->
-    <div class="hero">
-      <div>
-        <h1>Fórmate con <span>profesionales</span> del sector</h1>
-        <p>Consigue tu primer empleo en ciberseguridad sin experiencia previa. Te guiamos paso a paso con docentes que trabajan en el sector.</p>
-        <div>
-          <a href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener" class="btn-primary"><i class="fas fa-rocket"></i> Accede a la Academia</a>
-          <a href="#video" class="btn-outline"><i class="fas fa-play"></i> Ver video</a>
-        </div>
-        <div class="highlight-box"><p><strong>📢 3.5M de empleos sin cubrir en el mundo.</strong> Las empresas buscan talento y pagan bien. Empieza hoy.</p></div>
-      </div>
-      <div class="hero-image-wrapper">
-        <div class="hero-image"><img src="https://raw.githubusercontent.com/pantasec/Links/main/main.png" alt="LionxSecurity"></div>
-      </div>
-    </div>
-
-    <!-- VIDEO SECCIÓN -->
-    <div id="video" class="video-section">
-      <div class="video-tag">🎓 FORMACIÓN DE ÉLITE</div>
-      <h2 class="video-title">Aprende de <span>profesionales en activo</span> y salta al mercado</h2>
-      <p style="text-align: center; margin-bottom: 25px;">Descubre cómo nuestro sistema te prepara para conseguir tu primer empleo en ciberseguridad.</p>
-      <div class="video-wrapper">
-        <iframe src="https://www.youtube.com/embed/sNNLfqFaNgQ?rel=0" title="Clase gratuita LionxSecurity" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
-      <div class="cta-under-video">
-        <a href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener" class="btn-primary"><i class="fas fa-rocket"></i> Accede a la Academia</a>
-        <a href="https://cal.com/lionxsecurity-gmg0n1/30min" target="_blank" rel="noopener" class="btn-outline"><i class="fas fa-calendar-check"></i> Agenda tu llamada</a>
-      </div>
-    </div>
-
-    <!-- CASOS DE ÉXITO -->
-    <div class="success-section">
-      <h2>Ellos ya <span>lo consiguieron</span></h2>
-      <p class="success-subtitle">Alumnos que hoy trabajan en el sector de la ciberseguridad gracias a nuestra formación. Tú puedes ser el próximo.</p>
-      <div class="success-grid">
-        <div class="success-card">
-          <img src="https://raw.githubusercontent.com/pantasec/Links/main/image%20(1).webp" alt="Jesús Yeste Ramírez">
-          <h3>Jesús Yeste Ramírez</h3>
-          <span class="badge"><i class="fas fa-shield-alt"></i> Ciberseguridad</span>
-          <p>"Gracias a la formación de LionxSecurity conseguí mi primer empleo en el sector. El acompañamiento de los docentes fue clave."</p>
-        </div>
-        <div class="success-card">
-          <img src="https://raw.githubusercontent.com/pantasec/Links/main/Screenshot_1.jpg" alt="Salim El Hadri">
-          <h3>Salim El Hadri</h3>
-          <span class="badge"><i class="fas fa-shield-alt"></i> Ciberseguridad</span>
-          <p>"Vengo de otro sector y en menos de 6 meses estaba trabajando como analista de seguridad. La formación es 100% práctica."</p>
-        </div>
-        <div class="success-card">
-          <img src="https://raw.githubusercontent.com/pantasec/Links/main/Screenshot_2.jpg" alt="Daniel Torres Alzate">
-          <h3>Daniel Torres Alzate</h3>
-          <span class="badge"><i class="fas fa-shield-alt"></i> Ciberseguridad</span>
-          <p>"Con la metodología de LionxSecurity conseguí mi primera oportunidad en el sector. Recomendable 100%."</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- CTA FINAL -->
-    <div id="agendar" class="final-cta">
-      <h2>¿Listo para <span>tu primer empleo</span> en ciberseguridad?</h2>
-      <p>Agenda una llamada con nosotros y te explicaremos cómo nuestra formación te llevará al éxito.</p>
-      <div class="btn-row">
-        <a href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener" class="btn-primary" style="font-size: 1.2rem; padding: 18px 40px;">
-          <i class="fas fa-rocket"></i> Accede a la Academia
-        </a>
-        <a href="https://cal.com/lionxsecurity-gmg0n1/30min" target="_blank" rel="noopener" class="btn-outline" style="font-size: 1.2rem; padding: 18px 40px;">
-          <i class="fas fa-calendar-check"></i> Agenda tu llamada
-        </a>
-      </div>
-      <p style="margin-top: 20px; font-size: 0.9rem; color: #666;">Sin compromiso. Duración: 30 minutos.</p>
-    </div>
-
-    <!-- BOTONES FINALES: WHATSAPP Y HERRAMIENTAS -->
-    <div class="final-actions-section">
-      <p>👇 ¿Buscas empleo o quieres las herramientas de mis reels?</p>
-      <div class="final-actions-row">
-        <a href="https://chat.whatsapp.com/EypwtquFn5JKjgu1cY4nGs" target="_blank" rel="noopener" class="btn-wa-final">
-          <i class="fab fa-whatsapp"></i> Grupo WhatsApp
-        </a>
-        <!-- Este botón abre el popup de EmailOctopus -->
-        <button type="button" class="btn-tools-final" id="toolsBtn">
-          <i class="fas fa-tools"></i> Herramientas OSINT (Reels)
-        </button>
-      </div>
-    </div>
-
-    <div class="legal-footer">
-      <a href="https://privacy.lionxsecurity.es/">Privacidad</a>
-      <a href="https://legal.lionxsecurity.es/">Legal</a>
-      <span>© 2026 LionxSecurity</span>
-    </div>
-  </div>
-
-  <!-- ===== STICKY BAR (Fija) ===== -->
-  <div class="sticky-bar" id="stickyBar">
-    <a href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener" class="btn-primary"><i class="fas fa-rocket"></i> Academia</a>
-    <a href="https://cal.com/lionxsecurity-gmg0n1/30min" target="_blank" rel="noopener" class="btn-outline"><i class="fas fa-calendar-check"></i> Agenda tu llamada</a>
-  </div>
-
-  <!-- ===== POPUP 1: HERRAMIENTAS OSINT (EMAILOCTOPUS) ===== -->
-  <div class="popup-overlay" id="toolsPopup">
-    <div class="popup-box tools-popup">
-      <button class="popup-close" id="toolsClose" aria-label="Cerrar">&times;</button>
-      <span class="popup-badge">🦁 Acceso gratuito</span>
-      
-      <h2 class="popup-title">Recibe las <span>herramientas de mis reels</span> de OSINT</h2>
-      <p class="popup-sub">Déjanos tu email y te enviamos la lista de herramientas OSINT para investigación online que uso en mis vídeos. Sin spam.</p>
-      
-      <!-- Formulario EmailOctopus -->
-      <div class="popup-form-wrapper" id="eom-form-wrapper">
-        <script async src="https://eomail5.com/form/baf22084-8b3a-11f0-93d9-af63b4293a21.js" data-form="baf22084-8b3a-11f0-93d9-af63b4293a21"></script>
-      </div>
-      
-      <p class="popup-privacy">Al continuar aceptas nuestra <a href="https://privacy.lionxsecurity.es/" target="_blank">política de privacidad</a>.</p>
-    </div>
-  </div>
-
-  <!-- ===== POPUP 2: EMPLEO / EVALUACIÓN ===== -->
-  <div class="popup-overlay" id="jobPopup" role="dialog" aria-modal="true">
-    <div class="popup-box">
-      <button class="popup-close" id="jobPopupClose" aria-label="Cerrar">&times;</button>
-      <span class="popup-badge">💼 Evaluación de perfil</span>
-      
-      <h2 class="popup-title">¿Estás buscando <span>empleo en ciberseguridad</span>?</h2>
-      <p class="popup-sub">Háblanos directamente y nos ponemos en contacto contigo para evaluar tu perfil y decirte cómo enfocar tu búsqueda de trabajo.</p>
-      
-      <a href="https://wa.me/34624898460?text=Hola,%20estoy%20buscando%20empleo%20en%20ciberseguridad%20y%20me%20gustar%C3%ADa%20evaluar%20mi%20perfil" target="_blank" rel="noopener" class="popup-phone-btn">
-        <i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i> Hablar por WhatsApp
-      </a>
-      
-      <p style="font-size: 0.85rem; color: #888; margin-top: 16px;">+34 624 89 84 60</p>
-      <p class="popup-privacy">Al continuar aceptas nuestra <a href="https://privacy.lionxsecurity.es/" target="_blank">política de privacidad</a>.</p>
-    </div>
-  </div>
-
-  <!-- ===== SCRIPTS ===== -->
-  <script>
-    (function () {
-      const TOOLS_POPUP_KEY = 'lionx_tools_popup_shown';
-      const JOB_POPUP_KEY   = 'lionx_job_popup_shown';
-      
-      const toolsOverlay = document.getElementById('toolsPopup');
-      const toolsClose   = document.getElementById('toolsClose');
-      const toolsBtn     = document.getElementById('toolsBtn');
-      
-      const jobOverlay   = document.getElementById('jobPopup');
-      const jobClose     = document.getElementById('jobPopupClose');
-      
-      const stickyBar    = document.getElementById('stickyBar');
-      
-      let toolsShown = false;
-      let jobShown = false;
-      let stickyShown = false;
-
-      try { 
-        if (sessionStorage.getItem(TOOLS_POPUP_KEY)) toolsShown = true; 
-        if (sessionStorage.getItem(JOB_POPUP_KEY)) jobShown = true;
-      } catch(e) {}
-
-      // ---- POPUP 1: HERRAMIENTAS OSINT ----
-      function openToolsPopup() {
-        toolsOverlay.classList.add('show');
-        document.body.style.overflow = 'hidden';
-        try { sessionStorage.setItem(TOOLS_POPUP_KEY, '1'); } catch(e) {}
-      }
-      function closeToolsPopup() {
-        toolsOverlay.classList.remove('show');
-        document.body.style.overflow = '';
-      }
-
-      // ---- POPUP 2: EMPLEO ----
-      function openJobPopup() {
-        if (jobShown) return;
-        jobShown = true;
-        jobOverlay.classList.add('show');
-        document.body.style.overflow = 'hidden';
-        try { sessionStorage.setItem(JOB_POPUP_KEY, '1'); } catch(e) {}
-      }
-      function closeJobPopup() {
-        jobOverlay.classList.remove('show');
-        document.body.style.overflow = '';
-      }
-
-      // ---- CONTROL DE SCROLL ----
-      window.addEventListener('scroll', function () {
-        const h = document.documentElement;
-        const scrolled = (h.scrollTop + window.innerHeight) / h.scrollHeight * 100;
-
-        // Sticky bar al 35%
-        if (!stickyShown && scrolled >= 35) {
-          stickyBar.classList.add('show');
-          stickyShown = true;
-        }
-
-        // Popup empleo al 80%
-        if (!jobShown && scrolled >= 80) {
-          openJobPopup();
-        }
-      }, { passive: true });
-
-      // Trigger por tiempo para el popup de empleo (40s)
-      setTimeout(function() { if (!jobShown) openJobPopup(); }, 40000);
-
-      // ---- EVENTOS CLICK ----
-      // Al hacer clic en el botón naranja de herramientas, se abre su popup
-      toolsBtn.addEventListener('click', openToolsPopup);
-      
-      // Cierres
-      toolsClose.addEventListener('click', closeToolsPopup);
-      toolsOverlay.addEventListener('click', function (e) { if (e.target === toolsOverlay) closeToolsPopup(); });
-      
-      jobClose.addEventListener('click', closeJobPopup);
-      jobOverlay.addEventListener('click', function (e) { if (e.target === jobOverlay) closeJobPopup(); });
-
-      // ESC
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') {
-          if (toolsOverlay.classList.contains('show')) closeToolsPopup();
-          if (jobOverlay.classList.contains('show')) closeJobPopup();
-        }
-      });
-    })();
-  </script>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="header"><div class="wrap nav"><a class="brand" href="#main" aria-label="LionxSecurity, inicio"><img src="https://raw.githubusercontent.com/pantasec/Links/main/logo__lion.png" alt="" width="44" height="44"><span>Lionx<span class="accent">Security</span></span></a><a class="nav-link" href="#resultados">Casos de éxito</a></div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title"><div class="wrap hero-grid">
+<div><div class="eyebrow">Academia de ciberseguridad · Formación práctica</div><h1 id="hero-title">De cero a tu primer empleo en <span class="accent">ciberseguridad.</span></h1><p class="lead">Aprende hacking ético con profesionales en activo, desarrolla habilidades reales y construye tu camino hacia el sector. No necesitas experiencia previa para empezar.</p>
+<ul class="checks"><li>Una hoja de ruta clara, desde los fundamentos</li><li>Cursos, laboratorios y preparación para la eJPT</li><li>Mentoría y orientación para tu búsqueda de empleo</li></ul>
+<div class="actions" id="hero-actions"><a class="btn primary" data-cta="academy" data-position="hero" href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener">Acceder a la academia <span aria-hidden="true">→</span></a><a class="btn secondary" data-cta="booking" data-position="hero" href="https://cal.com/lionxsecurity-gmg0n1/30min" target="_blank" rel="noopener">Evaluar mi perfil</a></div><p class="micro">¿No sabes por dónde empezar? Reserva una llamada de 30 min sin compromiso.</p></div>
+<div class="video-card" id="video"><div class="video-stage" id="video-stage"><button type="button" class="video-launch" id="play-video" aria-label="Reproducir vídeo de presentación de LionxSecurity"><img src="https://i.ytimg.com/vi/YZH6qI3Yq5M/hqdefault.jpg" alt="" width="480" height="360" fetchpriority="high"><span class="play" aria-hidden="true">▶</span></button></div><div class="video-caption"><strong>Descubre cómo funciona la academia</strong><a href="https://www.youtube.com/watch?v=YZH6qI3Yq5M" target="_blank" rel="noopener">Ver en YouTube ↗</a></div><p class="video-note">Al reproducir el vídeo, se cargará el reproductor externo de YouTube.</p></div>
+</div></section>
+<div class="trust"><div class="wrap trust-grid"><div><span aria-hidden="true">✓</span>Desde cero</div><div><span aria-hidden="true">✓</span>Profesionales en activo</div><div><span aria-hidden="true">✓</span>Aprendizaje práctico</div><div><span aria-hidden="true">✓</span>Orientación laboral</div></div></div>
+<section class="section" id="metodo"><div class="wrap"><div class="intro"><div class="eyebrow">El camino</div><h2>No necesitas más tutoriales sueltos. <span class="accent">Necesitas una ruta.</span></h2><p>Deja de saltar entre vídeos, cursos y herramientas sin saber qué aprender después. Avanza con un plan estructurado y aplica lo que aprendes.</p></div><div class="grid3"><article class="card"><span class="step">01 / FUNDAMENTOS</span><h3>Construye una base sólida</h3><p>Aprende redes, Linux y hacking ético paso a paso, incluso si partes desde cero.</p></article><article class="card"><span class="step">02 / PRÁCTICA</span><h3>Demuestra lo que sabes hacer</h3><p>Resuelve laboratorios, practica con herramientas y prepárate para la certificación eJPT.</p></article><article class="card"><span class="step">03 / EMPLEO</span><h3>Prepara tu salto al sector</h3><p>Trabaja tu CV, LinkedIn y portfolio con orientación adaptada a tu perfil y objetivos profesionales.</p></article></div><div class="section-cta"><a class="btn primary" data-cta="booking" data-position="method" href="https://cal.com/lionxsecurity-gmg0n1/30min" target="_blank" rel="noopener">Quiero saber cuál es mi ruta →</a></div></div></section>
+<section class="section" id="programa"><div class="wrap"><div class="intro"><div class="eyebrow">Dentro de LionxSecurity</div><h2>Todo lo que necesitas para <span class="accent">avanzar con un objetivo.</span></h2><p>Formación técnica, recursos y acompañamiento en una misma comunidad.</p></div><div class="program-grid"><img class="program-photo" src="https://raw.githubusercontent.com/pantasec/Links/main/main.png" alt="Presentación de la academia LionxSecurity" loading="lazy"><div class="features"><article class="feature"><strong>🌐 Redes</strong><p>Fundamentos y práctica de redes.</p></article><article class="feature"><strong>💻 Hacking ético</strong><p>Metodología y técnicas en entornos autorizados.</p></article><article class="feature"><strong>🐧 Linux</strong><p>Terminal, comandos y entorno de trabajo.</p></article><article class="feature"><strong>🔎 Herramientas OSINT</strong><p>Las herramientas de investigación online que compartimos en redes.</p></article><article class="feature"><strong>🧪 Laboratorios</strong><p>Ejercicios y recursos para aplicar conocimientos.</p></article><article class="feature"><strong>🏆 Preparación eJPT</strong><p>Orientación para tu preparación técnica.</p></article><article class="feature"><strong>👨‍💻 Mentoría</strong><p>Acompañamiento y sesiones según tu plan.</p></article><article class="feature"><strong>💼 Inserción laboral</strong><p>CV, LinkedIn, portfolio y orientación profesional.</p></article></div></div><p class="micro">El acceso a cursos, recursos y acompañamiento depende de la membresía elegida. Consulta los detalles y precios en Skool.</p><div class="section-cta"><a class="btn primary" data-cta="academy" data-position="program" href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener">Ver la academia y sus planes →</a></div></div></section>
+<section class="section" id="resultados"><div class="wrap"><div class="intro"><div class="eyebrow">Historias de alumnos</div><h2>Ellos ya han dado el paso. <span class="accent">Tú puedes dar el siguiente.</span></h2><p>Conoce las experiencias de alumnos de LionxSecurity.</p></div><div class="grid3" id="testimonials"><article class="card success-card"><img src="https://raw.githubusercontent.com/pantasec/Links/main/image%20(1).webp" alt="Jesús Yeste Ramírez" loading="lazy"><h3>Jesús Yeste Ramírez</h3><blockquote>&quot;Gracias a la formación de LionxSecurity conseguí mi primer empleo en el sector. El acompañamiento de los docentes fue clave.&quot;</blockquote></article><article class="card success-card"><img src="https://raw.githubusercontent.com/pantasec/Links/main/Screenshot_1.jpg" alt="Salim El Hadri" loading="lazy"><h3>Salim El Hadri</h3><blockquote>&quot;Vengo de otro sector y en menos de 6 meses estaba trabajando como analista de seguridad. La formación es 100% práctica.&quot;</blockquote></article><article class="card success-card"><img src="https://raw.githubusercontent.com/pantasec/Links/main/Screenshot_2.jpg" alt="Daniel Torres Alzate" loading="lazy"><h3>Daniel Torres Alzate</h3><blockquote>&quot;Con la metodología de LionxSecurity conseguí mi primera oportunidad en el sector. Recomendable 100%.&quot;</blockquote></article></div><p class="disclaimer">Los testimonios reflejan experiencias individuales. La certificación y la obtención de empleo dependen, entre otros factores, de la preparación, el perfil y el mercado laboral.</p><div class="section-cta"><a class="btn secondary" data-cta="academy" data-position="testimonials" href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener">Conocer la comunidad y ver más información →</a></div></div></section>
+<section class="section" id="planes"><div class="wrap"><div class="intro"><div class="eyebrow">Tu próximo paso</div><h2>Elige cómo quieres empezar.</h2><p>¿Ya sabes lo que buscas o necesitas que te ayudemos a definir tu camino?</p></div><div class="paths"><article class="card path featured"><div class="eyebrow">Quiero empezar a aprender</div><h3>Accede a LionxSecurity</h3><p>Descubre nuestra comunidad, el contenido disponible y las membresías Standard, Premium y VIP.</p><ul><li>Formación y recursos según tu membresía.</li><li>Consulta los precios y contenidos antes de elegir.</li></ul><a class="btn primary" data-cta="academy" data-position="paths" href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener">Acceder a la academia →</a></article><article class="card path"><div class="eyebrow">Mi objetivo es trabajar en ciberseguridad</div><h3>Evaluamos tu perfil</h3><p>Reserva una llamada para hablar de tu situación, tus objetivos y el itinerario que puede encajar contigo.</p><ul><li>30 minutos para resolver dudas.</li><li>Sin compromiso de contratación.</li></ul><a class="btn secondary" data-cta="booking" data-position="paths" href="https://cal.com/lionxsecurity-gmg0n1/30min" target="_blank" rel="noopener">Agendar mi llamada →</a></article></div></div></section>
+<section class="section"><div class="wrap faq"><div class="intro"><div class="eyebrow">Antes de empezar</div><h2>Preguntas frecuentes</h2></div><details><summary>¿Puedo empezar sin experiencia en informática?</summary><p>Sí. La ruta parte de los fundamentos de redes y Linux para avanzar hacia habilidades de seguridad. Si tienes dudas sobre tu nivel, agenda una evaluación de perfil.</p></details><details><summary>¿Qué diferencia hay entre Standard, Premium y VIP?</summary><p>Las membresías permiten distintos niveles de acceso a recursos, cursos y acompañamiento. Consulta la oferta vigente en Skool para conocer qué incluye cada plan.</p></details><details><summary>¿Me ayudáis a conseguir trabajo?</summary><p>El programa de inserción laboral incluye orientación para preparar tu perfil, CV, LinkedIn y portfolio. No supone una garantía de contratación.</p></details><details><summary>¿La preparación eJPT incluye el examen?</summary><p>La academia ofrece preparación para la certificación. Consulta las condiciones de tu membresía para confirmar si incluye el voucher o si debes adquirirlo aparte.</p></details><details><summary>¿Tengo que contratar algo al agendar una llamada?</summary><p>No. La llamada sirve para conocer tu situación, resolver dudas y valorar si la formación encaja contigo.</p></details></div></section>
+<section class="section" id="agendar"><div class="wrap"><div class="final"><div class="eyebrow">Empieza a construir tu futuro</div><h2>Tu camino en ciberseguridad <span class="accent">empieza hoy.</span></h2><p>No tienes que tenerlo todo claro para dar el primer paso. Entra en la academia o habla con nosotros para definir tu ruta.</p><div class="actions" style="justify-content:center"><a class="btn primary" data-cta="academy" data-position="final" href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener">Acceder a la academia →</a><a class="btn secondary" data-cta="booking" data-position="final" href="https://cal.com/lionxsecurity-gmg0n1/30min" target="_blank" rel="noopener">Agendar mi llamada</a></div><p class="micro" style="margin-bottom:0">Llamada de 30 minutos · Sin compromiso</p></div></div></section>
+<section class="resources"><div class="wrap"><p>¿Todavía estás explorando el sector? Descubre nuestros recursos.</p><div class="actions"><button class="text-link" type="button" id="toolsBtn" data-cta="osint" data-position="resources">Herramientas OSINT de mis reels</button><a class="text-link" data-cta="whatsapp_group" data-position="resources" href="https://chat.whatsapp.com/EypwtquFn5JKjgu1cY4nGs" target="_blank" rel="noopener">Comunidad de WhatsApp</a><button class="text-link" type="button" id="jobBtn" data-cta="contact" data-position="resources">Hablar con nosotros</button></div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><span>© 2026 LionxSecurity</span><a href="https://privacy.lionxsecurity.es/">Privacidad</a><a href="https://legal.lionxsecurity.es/">Aviso legal</a></div></footer>
+<div class="sticky" id="stickyBar"><div class="wrap"><span class="sticky-label">Da el siguiente paso</span><a class="btn primary" data-cta="academy" data-position="sticky" href="https://www.skool.com/trabajo-en-ciber-5817/about" target="_blank" rel="noopener">Acceder a la academia</a><a class="btn secondary" data-cta="booking" data-position="sticky" href="https://cal.com/lionxsecurity-gmg0n1/30min" target="_blank" rel="noopener">Agendar llamada</a></div></div>
+<dialog id="toolsPopup" class="dialog" aria-labelledby="tools-title"><form method="dialog"><button class="close" aria-label="Cerrar">×</button></form><div class="eyebrow">Recursos gratuitos</div><h2 id="tools-title">Las herramientas <span class="accent">OSINT de mis reels.</span></h2><p>Déjanos tu email para recibir la lista de herramientas de investigación online que comparto en mis vídeos.</p><div class="form-wrap" id="eom-form-wrapper"></div><p class="privacy">Consulta nuestra <a href="https://privacy.lionxsecurity.es/" target="_blank" rel="noopener">política de privacidad</a>.</p></dialog>
+<dialog id="jobPopup" class="dialog" aria-labelledby="job-title"><form method="dialog"><button class="close" aria-label="Cerrar">×</button></form><div class="eyebrow">Evaluación de perfil</div><h2 id="job-title">¿Buscas <span class="accent">empleo en ciberseguridad?</span></h2><p>Cuéntanos tu situación y te orientaremos sobre el siguiente paso de tu formación.</p><a class="btn primary" data-cta="booking" data-position="contact" href="https://cal.com/lionxsecurity-gmg0n1/30min" target="_blank" rel="noopener">Agendar una llamada</a><a class="btn secondary" data-cta="whatsapp_direct" data-position="contact" href="https://wa.me/34624898460?text=Hola,%20estoy%20buscando%20empleo%20en%20ciberseguridad%20y%20me%20gustar%C3%ADa%20evaluar%20mi%20perfil" target="_blank" rel="noopener">Hablar por WhatsApp</a><p class="privacy">Consulta nuestra <a href="https://privacy.lionxsecurity.es/" target="_blank" rel="noopener">política de privacidad</a>.</p></dialog>
+<script>
+(()=>{
+  const $=id=>document.getElementById(id);
+  // Eventos locales: compatibles con una integración de analítica configurada aparte.
+  const track=(event,details={})=>{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event,...details});};
+  document.addEventListener('click',e=>{const el=e.target.closest('[data-cta]');if(el)track('lionx_cta_click',{cta_type:el.dataset.cta,cta_position:el.dataset.position});});
+  $('play-video').addEventListener('click',()=>{
+    const iframe=document.createElement('iframe');iframe.src='https://www.youtube-nocookie.com/embed/YZH6qI3Yq5M?autoplay=1&rel=0';iframe.title='Presentación de LionxSecurity';iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';$('video-stage').replaceChildren(iframe);iframe.focus();track('lionx_video_play');
+  },{once:true});
+  const sticky=$('stickyBar'), hero=$('hero-actions');
+  const updateSticky=()=>sticky.classList.toggle('visible',hero.getBoundingClientRect().bottom<0);
+  window.addEventListener('scroll',updateSticky,{passive:true});window.addEventListener('resize',updateSticky);updateSticky();
+  let formLoaded=false;
+  $('toolsBtn').addEventListener('click',()=>{const d=$('toolsPopup');d.showModal();if(!formLoaded){const s=document.createElement('script');s.async=true;s.src='https://eomail5.com/form/baf22084-8b3a-11f0-93d9-af63b4293a21.js';s.dataset.form='baf22084-8b3a-11f0-93d9-af63b4293a21';s.onerror=()=>{s.remove();formLoaded=false;$('eom-form-wrapper').textContent='No se ha podido cargar el formulario. Cierra y vuelve a intentarlo.';};$('eom-form-wrapper').replaceChildren(s);formLoaded=true;}});
+  $('jobBtn').addEventListener('click',()=>$('jobPopup').showModal());
+  for(const d of document.querySelectorAll('dialog')){d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});}
+})();
+</script>
 </body>
 </html>
